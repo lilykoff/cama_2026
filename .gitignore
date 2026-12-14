@@ -5,6 +5,9 @@
 .DS_Store
 .Rproj.user/
 
+docs/data/*
+docs/figs/*
+*files*
 # Session Data files
 .RData
 .RDataTmp
