@@ -1566,7 +1566,6 @@ ggsurvplot(
 ) 
 ```
 
----
 
 
 ---
@@ -1613,7 +1612,7 @@ What else is transportable?
 
 ---
 
-### From summary pressures to the full waveform
+### Full waveform
 
 <div style="font-size: 130%;">
 
@@ -1949,7 +1948,7 @@ plot_fpca(fpca_res_all, num_eigen = 3, n_plt = 25, pve = TRUE) +
 
 ## Takeaways
 
-<div style="font-size: 130%;">
+<div style="font-size: 125%;">
 
 ::: {.incremental}
 
@@ -1964,13 +1963,14 @@ plot_fpca(fpca_res_all, num_eigen = 3, n_plt = 25, pve = TRUE) +
 
 ## Future Directions
 
-<div style="font-size: 150%;">
+<div style="font-size: 125%;">
 
 ::: {.incremental}
 
 + Do changes in a person's fingerprint predict changes in function or health?
 + Standardizing processing and analysis pipelines for wearable accelerometry
 + Real-time prediction models for adverse outcomes during surgery
++ Whatever cool projects *you* are working on -- I'm excited by interesting data, clinical impact, and statistical methods motivated by real data 
 
 :::
 
