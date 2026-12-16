@@ -1175,7 +1175,6 @@ Each column has n points, one point per model, point corresponding to the model 
 
 ::: {.notes}
 rank-1 (rank-5) accuracies. same session: functional regression 98 (100), XGBoost 93 (99). train on session 1, test on session 2: functional 53 (69), XGBoost 58 (78)
-keep the model talk light - clinical audience. the point is that the patterns are person-specific, and not perfectly stable over time
 :::
 
 ---
@@ -1317,9 +1316,6 @@ p4 = sample_dat2 %>%
 
 # Hemodynamics and cardiac surgery 
 
-::: {.notes}
-section 3, ~15 min. same recipe, different signal
-:::
 
 ---
 
@@ -1629,7 +1625,6 @@ What else is transportable?
 </div>
 
 ::: {.notes}
-check the sampling rate before the talk (the code uses ~120 samples per second)
 take something "simple" - time series - and make more complex (image)
 :::
 
